@@ -48,6 +48,7 @@ const scripts = [
     <meta name="theme-color" content="#1b375b" />
     <title>{title}</title>
     <meta name="description" content={meta.description} />
+    {pathname === "/" && <meta name="business-profile-verification" content="SH2hqhm-arcKdk6EqQXyF7DftmFZWAodU4EYNudvlGA" />}
     {meta.noindex ? <meta name="robots" content="noindex" /> : <meta name="robots" content="index, follow, max-image-preview:large" />}
     {!meta.noindex && <link rel="canonical" href={canonical} />}
 
