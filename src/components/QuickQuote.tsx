@@ -1,5 +1,6 @@
 import useQuoteForm from "../hooks/useQuoteForm";
 import Arrow from "./Arrow";
+import SmsConsent from "./SmsConsent";
 import { business, quickQuote } from "../content/site";
 
 const empty = { name: "", email: "", phone: "", message: "" };
@@ -58,6 +59,7 @@ export default function QuickQuote() {
                 {form.error}
               </p>
             </div>
+            <SmsConsent className="sm:col-span-2 text-on-mat" />
           </form>
         )}
       </div>

@@ -2,6 +2,7 @@ import type { PageMeta } from "../lib/meta";
 import useQuoteForm from "../hooks/useQuoteForm";
 import PageHead from "../components/PageHead";
 import Arrow from "../components/Arrow";
+import SmsConsent from "../components/SmsConsent";
 import { about, business, contact } from "../content/site";
 
 const empty = { name: "", email: "", phone: "", company: "", projectType: "", timeline: "", message: "" };
@@ -151,6 +152,7 @@ export default function Contact() {
                       {form.error && <span className="hl">{form.error}</span>}
                     </p>
                   </div>
+                  <SmsConsent className="sm:col-span-2 text-ink-soft" />
                 </div>
               </form>
             )}

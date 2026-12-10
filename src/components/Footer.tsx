@@ -57,7 +57,7 @@ export default function Footer() {
         </div>
 
         <p className="label text-on-mat mt-6 flex flex-wrap justify-between gap-x-6 gap-y-2">
-          <span>&copy; {year} Advanced Sign &amp; Banner</span>
+          <span>&copy; {year} Advanced Sign &amp; Banner &middot; <Link to="/privacy" className="hover:text-mark">Privacy Policy</Link></span>
           <span>Designed, fabricated and installed in-house since 1999</span>
         </p>
       </div>

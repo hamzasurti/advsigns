@@ -25,7 +25,7 @@ if (!existsSync(DIST)) { console.error("dist/ is missing after the build"); proc
 
 /* Every page that should be public, with the ceilings for its title and description. */
 const PUBLIC_ROUTES = [
-  "/", "/public-works", "/services", "/about", "/contact", "/portfolio", "/testimonials",
+  "/", "/public-works", "/services", "/about", "/contact", "/portfolio", "/testimonials", "/privacy",
   "/signs/street", "/signs/building", "/signs/ada", "/signs/lobby",
   "/signs/vehicle-wraps", "/signs/wall-graphics", "/signs/laser-engraving",
 ];
